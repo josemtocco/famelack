@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+channels_raw.json
+stream_status.json
+*.log
+.DS_Store
