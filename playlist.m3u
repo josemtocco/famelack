@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Atualizado" group-title="Info",Atualizado 2026-12-23 13:18 UTC
+#EXTINF:-1 tvg-id="" tvg-name="Atualizado" group-title="Info",Atualizado 2026-12-23 22:40 UTC
 https://famelack.com
 #EXTINF:-1 tvg-id="n1fwFhAYUAT4DX" tvg-name="Cartoon Network Latin America Brazil" group-title="Animação",Cartoon Network Latin America Brazil
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
@@ -7,6 +7,8 @@ https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
 https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8
 #EXTINF:-1 tvg-id="9XbbeVg1n5OqoY" tvg-name="DreamWorks Channel Latin America Brazil" group-title="Animação",DreamWorks Channel Latin America Brazil
 https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8
+#EXTINF:-1 tvg-id="1JYYpqQgnjcE3u" tvg-name="NickOnline" group-title="Animação",NickOnline
+https://x1co.com.br/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ULyYWUZcwIJmqd" tvg-name="Tooncast Brazil" group-title="Animação",Tooncast Brazil
 https://cdn-1.netplaygo.com.br/TOONCAST/playlist.m3u8
 #EXTINF:-1 tvg-id="aPpjoxS7Oyu4bM" tvg-name="AWTV" group-title="Clássicos",AWTV
