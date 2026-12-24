@@ -12,8 +12,8 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "yeGOxGUEcp1bap": {
       "name": "Canal 25 Jundiai",
@@ -25,69 +25,9 @@
       "languages": [
         "por"
       ],
-      "inactive_count": 0,
+      "inactive_count": 1,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "d978UybcYA16ux": {
-      "name": "Canal N",
-      "url": "https://stmv.webtvninjas.com.br/canaln5188/canaln5188/playlist.m3u8",
-      "kind": "stream",
-      "category": "Entretenimento",
-      "category_slug": "entertainment",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "L3YkR6AcwrR8JI": {
-      "name": "Bem Mais TV",
-      "url": "https://d1wphzgkgc.map.azionedge.net/bemmaistv01/bemmaistv01/playlist.m3u8",
-      "kind": "stream",
-      "category": "Cultura",
-      "category_slug": "culture",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "lua1c7mx0j9rv8": {
-      "name": "Aratu On",
-      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8",
-      "kind": "stream",
-      "category": "Notícias",
-      "category_slug": "news",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "UOMFXhyr1JXaa5": {
-      "name": "Classique TV",
-      "url": "https://stmv1.srvif.com/classique/classique/playlist.m3u8",
-      "kind": "stream",
-      "category": "Filmes",
-      "category_slug": "movies",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
       "last_ok": "2026-12-24T05:20:31.208123+00:00"
     },
     "hrsVs9qqIiOboO": {
@@ -102,38 +42,8 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "wjGP3n4DkSPVQ1": {
-      "name": "Amazon Sat",
-      "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "aPpjoxS7Oyu4bM": {
-      "name": "AWTV",
-      "url": "https://awtv.nuvemplay.live/hls/stream.m3u8",
-      "kind": "stream",
-      "category": "Clássicos",
-      "category_slug": "classic",
-      "isGeoBlocked": true,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "4OYwTQMokvaR3R": {
       "name": "Chroma TV",
@@ -147,8 +57,8 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "zPf2V7QxJLXO2P": {
       "name": "CINDIE TV",
@@ -164,38 +74,38 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "n1fwFhAYUAT4DX": {
-      "name": "Cartoon Network Latin America Brazil",
-      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8",
+    "d978UybcYA16ux": {
+      "name": "Canal N",
+      "url": "https://stmv.webtvninjas.com.br/canaln5188/canaln5188/playlist.m3u8",
       "kind": "stream",
-      "category": "Animação",
-      "category_slug": "animation",
-      "isGeoBlocked": true,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "mwHSTM69pCIzkj": {
-      "name": "Cartoonito Latin America Brazil",
-      "url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8",
-      "kind": "stream",
-      "category": "Animação",
-      "category_slug": "animation",
+      "category": "Entretenimento",
+      "category_slug": "entertainment",
       "isGeoBlocked": false,
       "languages": [
         "por"
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "lua1c7mx0j9rv8": {
+      "name": "Aratu On",
+      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8",
+      "kind": "stream",
+      "category": "Notícias",
+      "category_slug": "news",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "DNa7AQHZDPi0it": {
       "name": "COM Brasil",
@@ -209,23 +119,23 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "rtbi6hxyaPNSIn": {
-      "name": "1001 Noites",
-      "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8",
+    "UOMFXhyr1JXaa5": {
+      "name": "Classique TV",
+      "url": "https://stmv1.srvif.com/classique/classique/playlist.m3u8",
       "kind": "stream",
-      "category": "Compras",
-      "category_slug": "shop",
+      "category": "Filmes",
+      "category_slug": "movies",
       "isGeoBlocked": false,
       "languages": [
         "por"
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "d6kHOoZLBLz2MF": {
       "name": "Comedy Central Brasil",
@@ -239,83 +149,23 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "Gv1yxD6u5vITHV": {
-      "name": "Boas Novas",
-      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
+    "aPpjoxS7Oyu4bM": {
+      "name": "AWTV",
+      "url": "https://awtv.nuvemplay.live/hls/stream.m3u8",
       "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
+      "category": "Clássicos",
+      "category_slug": "classic",
+      "isGeoBlocked": true,
       "languages": [
         "por"
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "SM0FavCZG665bI": {
-      "name": "Adesso TV",
-      "url": "https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "UAhjaEtOqhMqWa": {
-      "name": "Conexao TV",
-      "url": "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "ROiTYYd6LEWlIu": {
-      "name": "Canal Metropolitano de Noticias",
-      "url": "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8",
-      "kind": "stream",
-      "category": "Notícias",
-      "category_slug": "news",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "K0FRmHrggxRl0x": {
-      "name": "Araruna TV",
-      "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "UgU49sPYs4BxYb": {
       "name": "ConecTV Brasil",
@@ -329,8 +179,158 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "UAhjaEtOqhMqWa": {
+      "name": "Conexao TV",
+      "url": "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "Gv1yxD6u5vITHV": {
+      "name": "Boas Novas",
+      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "mwHSTM69pCIzkj": {
+      "name": "Cartoonito Latin America Brazil",
+      "url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8",
+      "kind": "stream",
+      "category": "Animação",
+      "category_slug": "animation",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "SM0FavCZG665bI": {
+      "name": "Adesso TV",
+      "url": "https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "rtbi6hxyaPNSIn": {
+      "name": "1001 Noites",
+      "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8",
+      "kind": "stream",
+      "category": "Compras",
+      "category_slug": "shop",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "n1fwFhAYUAT4DX": {
+      "name": "Cartoon Network Latin America Brazil",
+      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8",
+      "kind": "stream",
+      "category": "Animação",
+      "category_slug": "animation",
+      "isGeoBlocked": true,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "K0FRmHrggxRl0x": {
+      "name": "Araruna TV",
+      "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "ROiTYYd6LEWlIu": {
+      "name": "Canal Metropolitano de Noticias",
+      "url": "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8",
+      "kind": "stream",
+      "category": "Notícias",
+      "category_slug": "news",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "L3YkR6AcwrR8JI": {
+      "name": "Bem Mais TV",
+      "url": "https://d1wphzgkgc.map.azionedge.net/bemmaistv01/bemmaistv01/playlist.m3u8",
+      "kind": "stream",
+      "category": "Cultura",
+      "category_slug": "culture",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "wjGP3n4DkSPVQ1": {
+      "name": "Amazon Sat",
+      "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "rC9liFbpQiV2AH": {
       "name": "Canal 38",
@@ -344,38 +344,8 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "lagHJficp6nYbz": {
-      "name": "ge Fast",
-      "url": "https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "zCrJeuAQK2v5dx": {
-      "name": "ElyTV",
-      "url": "https://stmv1.srvsite.com/ely/ely/playlist.m3u8",
-      "kind": "stream",
-      "category": "Entretenimento",
-      "category_slug": "entertainment",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "b3HmytgXpnq9Lw": {
       "name": "Fala Litoral",
@@ -389,68 +359,8 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "v4GtUMLPMHYP7Y": {
-      "name": "Catve FM",
-      "url": "https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "a9d7JKx2qFGJdJ": {
-      "name": "Gospel Cartoon",
-      "url": "https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8",
-      "kind": "stream",
-      "category": "Religioso",
-      "category_slug": "religious",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "8kzr4O6mpKtXrA": {
-      "name": "Catve Master TV",
-      "url": "https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "DqexB6yaP4LscU": {
-      "name": "CNN Brasil",
-      "url": "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8",
-      "kind": "stream",
-      "category": "Notícias",
-      "category_slug": "news",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "g6KFBBvO5NqNqG": {
       "name": "Gospel Movie TV",
@@ -464,8 +374,38 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "a9d7JKx2qFGJdJ": {
+      "name": "Gospel Cartoon",
+      "url": "https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8",
+      "kind": "stream",
+      "category": "Religioso",
+      "category_slug": "religious",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "DqexB6yaP4LscU": {
+      "name": "CNN Brasil",
+      "url": "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8",
+      "kind": "stream",
+      "category": "Notícias",
+      "category_slug": "news",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "7nyUSJn5aAWm7k": {
       "name": "Canal Educacao",
@@ -479,23 +419,23 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "Kqr3JHbCw7DAtR": {
-      "name": "ISTV",
-      "url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8",
+    "v4GtUMLPMHYP7Y": {
+      "name": "Catve FM",
+      "url": "https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8",
       "kind": "stream",
-      "category": "Educação",
-      "category_slug": "education",
+      "category": "Geral",
+      "category_slug": "general",
       "isGeoBlocked": false,
       "languages": [
         "por"
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "1mJKc8xpAhQyKt": {
       "name": "Catve2",
@@ -509,12 +449,12 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "ieUGGeD0BYq9yv": {
-      "name": "Cultura Fast",
-      "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8",
+    "8kzr4O6mpKtXrA": {
+      "name": "Catve Master TV",
+      "url": "https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8",
       "kind": "stream",
       "category": "Geral",
       "category_slug": "general",
@@ -524,98 +464,8 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "NxqeGIVjUY8tcI": {
-      "name": "Loading",
-      "url": "https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8",
-      "kind": "stream",
-      "category": "Entretenimento",
-      "category_slug": "entertainment",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "jsKaliNIblEwB9": {
-      "name": "L!ke",
-      "url": "https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "bXLcz6uiJ323gF": {
-      "name": "Conecta Mais TV",
-      "url": "https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8",
-      "kind": "stream",
-      "category": "Entretenimento",
-      "category_slug": "entertainment",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "yBEPccaAuhWYRd": {
-      "name": "Discovery Kids Latin America Brazil",
-      "url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8",
-      "kind": "stream",
-      "category": "Infantil",
-      "category_slug": "kids",
-      "isGeoBlocked": true,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "9XbbeVg1n5OqoY": {
-      "name": "DreamWorks Channel Latin America Brazil",
-      "url": "https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8",
-      "kind": "stream",
-      "category": "Animação",
-      "category_slug": "animation",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "exMyzeywJG1fc3": {
-      "name": "Food Network Latin America Brazil",
-      "url": "https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8",
-      "kind": "stream",
-      "category": "Culinária",
-      "category_slug": "cooking",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "j2PNx5Xg25mTJj": {
       "name": "KpopTV Play",
@@ -630,173 +480,23 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "2nMTmYzlgyLzZn": {
-      "name": "Demais TV",
-      "url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8",
+    "Kqr3JHbCw7DAtR": {
+      "name": "ISTV",
+      "url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8",
       "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
+      "category": "Educação",
+      "category_slug": "education",
       "isGeoBlocked": false,
       "languages": [
         "por"
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "uBGBZ1tmmDfH55": {
-      "name": "Elemental Channel",
-      "url": "https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8",
-      "kind": "stream",
-      "category": "Entretenimento",
-      "category_slug": "entertainment",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "GhFNKINnqmhJYK": {
-      "name": "Fonte TV",
-      "url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8",
-      "kind": "stream",
-      "category": "Religioso",
-      "category_slug": "religious",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "vTgAI9VGNp0y8I": {
-      "name": "EUTV",
-      "url": "https://srt01.logicahost.com.br/kc_eutv/index.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "TTOE5JAF2dsOwo": {
-      "name": "O Dia TV",
-      "url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "iTYbfotwsIv7iD": {
-      "name": "Nickelodeon",
-      "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
-      "kind": "stream",
-      "category": "Infantil",
-      "category_slug": "kids",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "x5mwCmjYC8lT9Y": {
-      "name": "Despertar TV",
-      "url": "https://br.conectmy.com.br/DespertarTV/index.m3u8",
-      "kind": "stream",
-      "category": "Religioso",
-      "category_slug": "religious",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "AWbO3MTrOLeQig": {
-      "name": "MyTime Movie Network",
-      "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8",
-      "kind": "stream",
-      "category": "Filmes",
-      "category_slug": "movies",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "5Qp2TZPAiKhcdU": {
-      "name": "IMPD TV Worldwide",
-      "url": "https://igrejamundial.nuvemplay.live/hls/stream.m3u8",
-      "kind": "stream",
-      "category": "Religioso",
-      "category_slug": "religious",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "pwNSvcC8tmy7wH": {
-      "name": "History",
-      "url": "https://cdn-6.nxplay.com.br/HISTORY/index.m3u8",
-      "kind": "stream",
-      "category": "Documentários",
-      "category_slug": "documentary",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "LibEmLeog5q1Cm": {
-      "name": "History 2 Latin America Brazil",
-      "url": "https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8",
-      "kind": "stream",
-      "category": "Documentários",
-      "category_slug": "documentary",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "nvi12xPQhPg1F5": {
       "name": "Canal Gov",
@@ -810,8 +510,248 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "ieUGGeD0BYq9yv": {
+      "name": "Cultura Fast",
+      "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "zCrJeuAQK2v5dx": {
+      "name": "ElyTV",
+      "url": "https://stmv1.srvsite.com/ely/ely/playlist.m3u8",
+      "kind": "stream",
+      "category": "Entretenimento",
+      "category_slug": "entertainment",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "9XbbeVg1n5OqoY": {
+      "name": "DreamWorks Channel Latin America Brazil",
+      "url": "https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8",
+      "kind": "stream",
+      "category": "Animação",
+      "category_slug": "animation",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "yBEPccaAuhWYRd": {
+      "name": "Discovery Kids Latin America Brazil",
+      "url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8",
+      "kind": "stream",
+      "category": "Infantil",
+      "category_slug": "kids",
+      "isGeoBlocked": true,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "GhFNKINnqmhJYK": {
+      "name": "Fonte TV",
+      "url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8",
+      "kind": "stream",
+      "category": "Religioso",
+      "category_slug": "religious",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "lagHJficp6nYbz": {
+      "name": "ge Fast",
+      "url": "https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "NxqeGIVjUY8tcI": {
+      "name": "Loading",
+      "url": "https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8",
+      "kind": "stream",
+      "category": "Entretenimento",
+      "category_slug": "entertainment",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "iTYbfotwsIv7iD": {
+      "name": "Nickelodeon",
+      "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
+      "kind": "stream",
+      "category": "Infantil",
+      "category_slug": "kids",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "TTOE5JAF2dsOwo": {
+      "name": "O Dia TV",
+      "url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "bXLcz6uiJ323gF": {
+      "name": "Conecta Mais TV",
+      "url": "https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8",
+      "kind": "stream",
+      "category": "Entretenimento",
+      "category_slug": "entertainment",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "x5mwCmjYC8lT9Y": {
+      "name": "Despertar TV",
+      "url": "https://br.conectmy.com.br/DespertarTV/index.m3u8",
+      "kind": "stream",
+      "category": "Religioso",
+      "category_slug": "religious",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "exMyzeywJG1fc3": {
+      "name": "Food Network Latin America Brazil",
+      "url": "https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8",
+      "kind": "stream",
+      "category": "Culinária",
+      "category_slug": "cooking",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "pwNSvcC8tmy7wH": {
+      "name": "History",
+      "url": "https://cdn-6.nxplay.com.br/HISTORY/index.m3u8",
+      "kind": "stream",
+      "category": "Documentários",
+      "category_slug": "documentary",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "LibEmLeog5q1Cm": {
+      "name": "History 2 Latin America Brazil",
+      "url": "https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8",
+      "kind": "stream",
+      "category": "Documentários",
+      "category_slug": "documentary",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "vTgAI9VGNp0y8I": {
+      "name": "EUTV",
+      "url": "https://srt01.logicahost.com.br/kc_eutv/index.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "jsKaliNIblEwB9": {
+      "name": "L!ke",
+      "url": "https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "1JYYpqQgnjcE3u": {
       "name": "NickOnline",
@@ -823,55 +763,25 @@
       "languages": [
         "por"
       ],
-      "inactive_count": 2,
+      "inactive_count": 3,
       "first_seen": "2026-12-23T22:40:02.883727+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
       "last_ok": null
     },
-    "jKDEdNqLxjs3LB": {
-      "name": "RBATV",
-      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8",
+    "5Qp2TZPAiKhcdU": {
+      "name": "IMPD TV Worldwide",
+      "url": "https://igrejamundial.nuvemplay.live/hls/stream.m3u8",
       "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
+      "category": "Religioso",
+      "category_slug": "religious",
       "isGeoBlocked": false,
       "languages": [
         "por"
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "qSyu5IDtM6ZOyX": {
-      "name": "J3NEWS TV",
-      "url": "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8",
-      "kind": "stream",
-      "category": "Notícias",
-      "category_slug": "news",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "TPTBqvtnc5kyaM": {
-      "name": "Record News",
-      "url": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8",
-      "kind": "stream",
-      "category": "Notícias",
-      "category_slug": "news",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "846V8NIrMo8bSl": {
       "name": "NatureTime BR",
@@ -885,87 +795,12 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "Uk3TstZNoN0RvI": {
-      "name": "Red Bull TV BR",
-      "url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8",
-      "kind": "stream",
-      "category": "Outdoor",
-      "category_slug": "outdoor",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "G7hfnJjWbtmF49": {
-      "name": "Rede Gospel",
-      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
-      "kind": "stream",
-      "category": "Religioso",
-      "category_slug": "religious",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "RyOVqbmtMSnxSw": {
-      "name": "Play TV",
-      "url": "https://isaocorp.cloudecast.com/playtv/index.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "9d48GJ8ZkwJuHl": {
-      "name": "SBT Nacional",
-      "url": "https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "OBDd57YpdSCacm": {
-      "name": "RecordTV Sao Paulo",
-      "url": "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "x42kDC1pU1frE7": {
-      "name": "Plena TV",
-      "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
+    "TPTBqvtnc5kyaM": {
+      "name": "Record News",
+      "url": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8",
       "kind": "stream",
       "category": "Notícias",
       "category_slug": "news",
@@ -975,42 +810,27 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "U3DpMtYOb9rdHp": {
-      "name": "Lamore Rock Show WebTV",
-      "url": "https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8",
+    "AWbO3MTrOLeQig": {
+      "name": "MyTime Movie Network",
+      "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8",
       "kind": "stream",
-      "category": "Música",
-      "category_slug": "music",
+      "category": "Filmes",
+      "category_slug": "movies",
       "isGeoBlocked": false,
       "languages": [
         "por"
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "kuBm514WWhIzx5": {
-      "name": "NTV",
-      "url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8",
-      "kind": "stream",
-      "category": "Entretenimento",
-      "category_slug": "entertainment",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "rt7SLz6glAqm6R": {
-      "name": "Record",
-      "url": "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8",
+    "jKDEdNqLxjs3LB": {
+      "name": "RBATV",
+      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8",
       "kind": "stream",
       "category": "Geral",
       "category_slug": "general",
@@ -1020,8 +840,23 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "qSyu5IDtM6ZOyX": {
+      "name": "J3NEWS TV",
+      "url": "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8",
+      "kind": "stream",
+      "category": "Notícias",
+      "category_slug": "news",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "OKRKy0KkktDnXu": {
       "name": "Rede Brasil",
@@ -1035,12 +870,87 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "nAmOoT8sSkynoe": {
-      "name": "Petlovers TV",
-      "url": "https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8",
+    "RyOVqbmtMSnxSw": {
+      "name": "Play TV",
+      "url": "https://isaocorp.cloudecast.com/playtv/index.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "OBDd57YpdSCacm": {
+      "name": "RecordTV Sao Paulo",
+      "url": "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "x42kDC1pU1frE7": {
+      "name": "Plena TV",
+      "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
+      "kind": "stream",
+      "category": "Notícias",
+      "category_slug": "news",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "9d48GJ8ZkwJuHl": {
+      "name": "SBT Nacional",
+      "url": "https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "Uk3TstZNoN0RvI": {
+      "name": "Red Bull TV BR",
+      "url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8",
+      "kind": "stream",
+      "category": "Outdoor",
+      "category_slug": "outdoor",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "kuBm514WWhIzx5": {
+      "name": "NTV",
+      "url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8",
       "kind": "stream",
       "category": "Entretenimento",
       "category_slug": "entertainment",
@@ -1050,38 +960,23 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "jGHLE7FGPpDgid": {
-      "name": "Rede NGT",
-      "url": "https://isaocorp.cloudecast.com/ngt/index.m3u8",
+    "rt7SLz6glAqm6R": {
+      "name": "Record",
+      "url": "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8",
       "kind": "stream",
-      "category": "Entretenimento",
-      "category_slug": "entertainment",
+      "category": "Geral",
+      "category_slug": "general",
       "isGeoBlocked": false,
       "languages": [
         "por"
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "4U0vPt3xonAlyK": {
-      "name": "Rede Impacto Gospel TV",
-      "url": "https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8",
-      "kind": "stream",
-      "category": "Religioso",
-      "category_slug": "religious",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "uyFy17QwvWeu6p": {
       "name": "Rádio Temas de Novelas",
@@ -1095,23 +990,68 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "iXVYKPck3jQlO0": {
-      "name": "Rede Meio Norte",
-      "url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8",
+    "4U0vPt3xonAlyK": {
+      "name": "Rede Impacto Gospel TV",
+      "url": "https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8",
       "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
+      "category": "Religioso",
+      "category_slug": "religious",
       "isGeoBlocked": false,
       "languages": [
         "por"
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "nAmOoT8sSkynoe": {
+      "name": "Petlovers TV",
+      "url": "https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8",
+      "kind": "stream",
+      "category": "Entretenimento",
+      "category_slug": "entertainment",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "U3DpMtYOb9rdHp": {
+      "name": "Lamore Rock Show WebTV",
+      "url": "https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8",
+      "kind": "stream",
+      "category": "Música",
+      "category_slug": "music",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "jGHLE7FGPpDgid": {
+      "name": "Rede NGT",
+      "url": "https://isaocorp.cloudecast.com/ngt/index.m3u8",
+      "kind": "stream",
+      "category": "Entretenimento",
+      "category_slug": "entertainment",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "Vb5UmL3kI10ppP": {
       "name": "Tooncast Brasil",
@@ -1125,8 +1065,8 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "7omf3emk4fDdL8": {
       "name": "STZ TV",
@@ -1140,27 +1080,12 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "zcoCA9mHfb19F8": {
-      "name": "REDE SPi",
-      "url": "https://video11.logicahost.com.br/redespi/redespi/playlist.m3u8",
-      "kind": "stream",
-      "category": "Cultura",
-      "category_slug": "culture",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "trGjHBEHG2rfsL": {
-      "name": "Rede SPTV",
-      "url": "https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8",
+    "2nMTmYzlgyLzZn": {
+      "name": "Demais TV",
+      "url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8",
       "kind": "stream",
       "category": "Geral",
       "category_slug": "general",
@@ -1170,37 +1095,37 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "sI8hLOEw48l5jP": {
-      "name": "Santa Cecilia TV",
-      "url": "https://video10.logicahost.com.br/unisanta/unisanta/playlist.m3u8",
+    "uBGBZ1tmmDfH55": {
+      "name": "Elemental Channel",
+      "url": "https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8",
       "kind": "stream",
-      "category": "Educação",
-      "category_slug": "education",
+      "category": "Entretenimento",
+      "category_slug": "entertainment",
       "isGeoBlocked": false,
       "languages": [
         "por"
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "zMInhl6JZJHQnT": {
-      "name": "SBT Interior",
-      "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
+    "G7hfnJjWbtmF49": {
+      "name": "Rede Gospel",
+      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
       "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
+      "category": "Religioso",
+      "category_slug": "religious",
       "isGeoBlocked": false,
       "languages": [
         "por"
       ],
-      "inactive_count": 0,
+      "inactive_count": 1,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
       "last_ok": "2026-12-24T05:20:31.208123+00:00"
     },
     "nYK5boMixVyZNl": {
@@ -1215,12 +1140,27 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "pP6SnedE0hiHpP": {
-      "name": "TV Arapuan",
-      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
+    "zcoCA9mHfb19F8": {
+      "name": "REDE SPi",
+      "url": "https://video11.logicahost.com.br/redespi/redespi/playlist.m3u8",
+      "kind": "stream",
+      "category": "Cultura",
+      "category_slug": "culture",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "trGjHBEHG2rfsL": {
+      "name": "Rede SPTV",
+      "url": "https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8",
       "kind": "stream",
       "category": "Geral",
       "category_slug": "general",
@@ -1230,53 +1170,8 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "Q3Qw7sPKfEigSW": {
-      "name": "SBT News",
-      "url": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8",
-      "kind": "stream",
-      "category": "Notícias",
-      "category_slug": "news",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "T0HdYcHkc0y67Z": {
-      "name": "TV CAJUI WEB",
-      "url": "https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "Po4Shf4tXLTh89": {
-      "name": "Rede Minas",
-      "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8",
-      "kind": "stream",
-      "category": "Educação",
-      "category_slug": "education",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "QpFBz4IliCTjej": {
       "name": "Sony Channel",
@@ -1290,8 +1185,53 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "pP6SnedE0hiHpP": {
+      "name": "TV Arapuan",
+      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "zMInhl6JZJHQnT": {
+      "name": "SBT Interior",
+      "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "T0HdYcHkc0y67Z": {
+      "name": "TV CAJUI WEB",
+      "url": "https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "LLNkgpUxL9eFFQ": {
       "name": "SOU TV",
@@ -1305,83 +1245,38 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "gmhCmWMyVhRnQj": {
-      "name": "TV Comunitaria",
-      "url": "https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=",
+    "Po4Shf4tXLTh89": {
+      "name": "Rede Minas",
+      "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8",
       "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
+      "category": "Educação",
+      "category_slug": "education",
       "isGeoBlocked": false,
       "languages": [
         "por"
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "qCuTFdCquJLndB": {
-      "name": "TV Clube",
-      "url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8",
+    "sI8hLOEw48l5jP": {
+      "name": "Santa Cecilia TV",
+      "url": "https://video10.logicahost.com.br/unisanta/unisanta/playlist.m3u8",
       "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
+      "category": "Educação",
+      "category_slug": "education",
       "isGeoBlocked": false,
       "languages": [
         "por"
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "80LbGxmVbKe73Z": {
-      "name": "Plenitude TV",
-      "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8",
-      "kind": "stream",
-      "category": "Religioso",
-      "category_slug": "religious",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "85wduTUF2OC9v0": {
-      "name": "TV Curuca",
-      "url": "https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8",
-      "kind": "stream",
-      "category": "Entretenimento",
-      "category_slug": "entertainment",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "WxSrWAmqcJscq8": {
-      "name": "TV Aldeia",
-      "url": "https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "ULyYWUZcwIJmqd": {
       "name": "Tooncast Brazil",
@@ -1395,12 +1290,12 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "wQwzJWldq22ymG": {
-      "name": "SIC TV",
-      "url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8",
+    "iXVYKPck3jQlO0": {
+      "name": "Rede Meio Norte",
+      "url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8",
       "kind": "stream",
       "category": "Geral",
       "category_slug": "general",
@@ -1410,27 +1305,12 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "g9CYymT71D0CvN": {
-      "name": "TV Alianca Catarinense",
-      "url": "https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "sDQABoW0Q83Dxf": {
-      "name": "TV Aparecida",
-      "url": "https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8",
+    "80LbGxmVbKe73Z": {
+      "name": "Plenitude TV",
+      "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8",
       "kind": "stream",
       "category": "Religioso",
       "category_slug": "religious",
@@ -1440,23 +1320,8 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "YT6xhGpFtzQ7eS": {
-      "name": "TV Alternativa",
-      "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "V0XkCpZaBd9fMY": {
       "name": "TV Cultura",
@@ -1470,8 +1335,68 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "85wduTUF2OC9v0": {
+      "name": "TV Curuca",
+      "url": "https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8",
+      "kind": "stream",
+      "category": "Entretenimento",
+      "category_slug": "entertainment",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "gmhCmWMyVhRnQj": {
+      "name": "TV Comunitaria",
+      "url": "https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "WxSrWAmqcJscq8": {
+      "name": "TV Aldeia",
+      "url": "https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "wQwzJWldq22ymG": {
+      "name": "SIC TV",
+      "url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "ZJOYM3VaO0rhgL": {
       "name": "TV Brasil",
@@ -1485,12 +1410,12 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "xa4uQgENeLOjdU": {
-      "name": "TV Mais Marica",
-      "url": "https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8",
+    "qCuTFdCquJLndB": {
+      "name": "TV Clube",
+      "url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8",
       "kind": "stream",
       "category": "Geral",
       "category_slug": "general",
@@ -1500,12 +1425,27 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "tlMRtrczD2xa0E": {
-      "name": "TCM 10 HD",
-      "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
+    "YT6xhGpFtzQ7eS": {
+      "name": "TV Alternativa",
+      "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "Q3Qw7sPKfEigSW": {
+      "name": "SBT News",
+      "url": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8",
       "kind": "stream",
       "category": "Notícias",
       "category_slug": "news",
@@ -1515,8 +1455,23 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "g9CYymT71D0CvN": {
+      "name": "TV Alianca Catarinense",
+      "url": "https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "9IRp7pJ3B28WfW": {
       "name": "TV Passo Fundo",
@@ -1530,68 +1485,23 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "xKDQOqASQ4agQQ": {
-      "name": "TV Globo Sao Paulo",
-      "url": "https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8",
+    "tlMRtrczD2xa0E": {
+      "name": "TCM 10 HD",
+      "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
       "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
+      "category": "Notícias",
+      "category_slug": "news",
       "isGeoBlocked": false,
       "languages": [
         "por"
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "I9RxXIiA73hzpZ": {
-      "name": "TV Caravelas",
-      "url": "https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "ZGv2yrRi6TGWoZ": {
-      "name": "TV Cidade Verde Cuiaba",
-      "url": "https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "mYmsNZmHBieLeB": {
-      "name": "TV Series",
-      "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8",
-      "kind": "stream",
-      "category": "Séries",
-      "category_slug": "series",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "V69nAzWDuUySww": {
       "name": "TV Difusao",
@@ -1605,23 +1515,53 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "J4eb8pMfTeVAGZ": {
-      "name": "TV Life America",
-      "url": "https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8",
+    "sDQABoW0Q83Dxf": {
+      "name": "TV Aparecida",
+      "url": "https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8",
       "kind": "stream",
-      "category": "Cultura",
-      "category_slug": "culture",
+      "category": "Religioso",
+      "category_slug": "religious",
       "isGeoBlocked": false,
       "languages": [
         "por"
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "mYmsNZmHBieLeB": {
+      "name": "TV Series",
+      "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8",
+      "kind": "stream",
+      "category": "Séries",
+      "category_slug": "series",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "xa4uQgENeLOjdU": {
+      "name": "TV Mais Marica",
+      "url": "https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "83xAZSUasM37Zn": {
       "name": "TV Sao Raimundo",
@@ -1635,12 +1575,27 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "OXfFnCDtrQdqyq": {
-      "name": "TV Guara",
-      "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8",
+    "J4eb8pMfTeVAGZ": {
+      "name": "TV Life America",
+      "url": "https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8",
+      "kind": "stream",
+      "category": "Cultura",
+      "category_slug": "culture",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "xKDQOqASQ4agQQ": {
+      "name": "TV Globo Sao Paulo",
+      "url": "https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8",
       "kind": "stream",
       "category": "Geral",
       "category_slug": "general",
@@ -1650,8 +1605,38 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "I9RxXIiA73hzpZ": {
+      "name": "TV Caravelas",
+      "url": "https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "ZGv2yrRi6TGWoZ": {
+      "name": "TV Cidade Verde Cuiaba",
+      "url": "https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "dcIkvJvyHx3mhL": {
       "name": "TV Padre Cicero",
@@ -1665,8 +1650,8 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "uIVAe8DSGFaFTP": {
       "name": "TV Maanaim",
@@ -1680,12 +1665,12 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "KVllxnWTBDMvKb": {
-      "name": "TV BRICS Portuguese",
-      "url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8",
+    "2bhXPviPJO5yGg": {
+      "name": "TV Brasil Oeste",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
       "kind": "stream",
       "category": "Geral",
       "category_slug": "general",
@@ -1693,9 +1678,9 @@
       "languages": [
         "por"
       ],
-      "inactive_count": 0,
+      "inactive_count": 1,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
       "last_ok": "2026-12-24T05:20:31.208123+00:00"
     },
     "riJfvbebPYWsNV": {
@@ -1710,68 +1695,8 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "V4MbqT9I3cOQpC": {
-      "name": "TV Mega Brejo",
-      "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8",
-      "kind": "stream",
-      "category": "Entretenimento",
-      "category_slug": "entertainment",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "2bhXPviPJO5yGg": {
-      "name": "TV Brasil Oeste",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "gCVJcKLK6bSl2b": {
-      "name": "TV Universal",
-      "url": "https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8",
-      "kind": "stream",
-      "category": "Religioso",
-      "category_slug": "religious",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "UnzV9n8PzA8nFp": {
-      "name": "TVCOM Maceio",
-      "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "XpxA94QtQs0LY5": {
       "name": "TV Pai Eterno",
@@ -1786,8 +1711,53 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "OXfFnCDtrQdqyq": {
+      "name": "TV Guara",
+      "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "UnzV9n8PzA8nFp": {
+      "name": "TVCOM Maceio",
+      "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "V4MbqT9I3cOQpC": {
+      "name": "TV Mega Brejo",
+      "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8",
+      "kind": "stream",
+      "category": "Entretenimento",
+      "category_slug": "entertainment",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "w2GfVNVMjp9Up3": {
       "name": "TV Petropolis",
@@ -1801,8 +1771,8 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "a7CMXw0bn8ka0Y": {
       "name": "TVitape",
@@ -1816,23 +1786,23 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "uuY5YZeX02rDGh": {
-      "name": "VEJA+ TV",
-      "url": "https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja.m3u8",
+    "gCVJcKLK6bSl2b": {
+      "name": "TV Universal",
+      "url": "https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8",
       "kind": "stream",
-      "category": "Notícias",
-      "category_slug": "news",
+      "category": "Religioso",
+      "category_slug": "religious",
       "isGeoBlocked": false,
       "languages": [
         "por"
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "pi2MZbrMdUBAEF": {
       "name": "TV Metropole",
@@ -1846,38 +1816,8 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "3SFbEQ5XiHL1nO": {
-      "name": "TV Sul Bahia",
-      "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
-      "kind": "stream",
-      "category": "Geral",
-      "category_slug": "general",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "g2SbVNfLdhZo2E": {
-      "name": "TV+Pet",
-      "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8",
-      "kind": "stream",
-      "category": "Entretenimento",
-      "category_slug": "entertainment",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "AOHnHwbs1j6atl": {
       "name": "TVLatinaSat",
@@ -1891,23 +1831,23 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "cq3PWw1jPUEwbQ": {
-      "name": "TV Zoom",
-      "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8",
+    "uuY5YZeX02rDGh": {
+      "name": "VEJA+ TV",
+      "url": "https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja.m3u8",
       "kind": "stream",
-      "category": "Entretenimento",
-      "category_slug": "entertainment",
+      "category": "Notícias",
+      "category_slug": "news",
       "isGeoBlocked": false,
       "languages": [
         "por"
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "J4DnDUqRUIuryu": {
       "name": "TV Marajoara",
@@ -1921,27 +1861,12 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "PwSUtqNu2t8L9G": {
-      "name": "TVideoNews",
-      "url": "https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8",
-      "kind": "stream",
-      "category": "Notícias",
-      "category_slug": "news",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "Usf2BltRW6eJ5I": {
-      "name": "TV Vila Real",
-      "url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8",
+    "3SFbEQ5XiHL1nO": {
+      "name": "TV Sul Bahia",
+      "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
       "kind": "stream",
       "category": "Geral",
       "category_slug": "general",
@@ -1951,23 +1876,8 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
-    },
-    "ttXq8ZNg7RXMjI": {
-      "name": "UMA TV",
-      "url": "https://umatv.nuvemplay.live/hls/stream.m3u8",
-      "kind": "stream",
-      "category": "Entretenimento",
-      "category_slug": "entertainment",
-      "isGeoBlocked": false,
-      "languages": [
-        "por"
-      ],
-      "inactive_count": 0,
-      "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "HhUtzRJjCR6lUu": {
       "name": "TV UFOP",
@@ -1981,38 +1891,83 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "zl4dG47LdOz5oN": {
-      "name": "TV Camara",
-      "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
+    "Usf2BltRW6eJ5I": {
+      "name": "TV Vila Real",
+      "url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8",
       "kind": "stream",
-      "category": "Legislativo",
-      "category_slug": "legislative",
+      "category": "Geral",
+      "category_slug": "general",
       "isGeoBlocked": false,
       "languages": [
         "por"
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
-    "7UeLUueVRqvHR1": {
-      "name": "Unisul TV",
-      "url": "https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=",
+    "g2SbVNfLdhZo2E": {
+      "name": "TV+Pet",
+      "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8",
       "kind": "stream",
-      "category": "Cultura",
-      "category_slug": "culture",
+      "category": "Entretenimento",
+      "category_slug": "entertainment",
       "isGeoBlocked": false,
       "languages": [
         "por"
       ],
-      "inactive_count": 1,
+      "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-23T22:40:02.883727+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "ttXq8ZNg7RXMjI": {
+      "name": "UMA TV",
+      "url": "https://umatv.nuvemplay.live/hls/stream.m3u8",
+      "kind": "stream",
+      "category": "Entretenimento",
+      "category_slug": "entertainment",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "cq3PWw1jPUEwbQ": {
+      "name": "TV Zoom",
+      "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8",
+      "kind": "stream",
+      "category": "Entretenimento",
+      "category_slug": "entertainment",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "PwSUtqNu2t8L9G": {
+      "name": "TVideoNews",
+      "url": "https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8",
+      "kind": "stream",
+      "category": "Notícias",
+      "category_slug": "news",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "RR1JUgMyYIDOOG": {
       "name": "TV Terceiro Anjo",
@@ -2026,8 +1981,53 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "zl4dG47LdOz5oN": {
+      "name": "TV Camara",
+      "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
+      "kind": "stream",
+      "category": "Legislativo",
+      "category_slug": "legislative",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "KVllxnWTBDMvKb": {
+      "name": "TV BRICS Portuguese",
+      "url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8",
+      "kind": "stream",
+      "category": "Geral",
+      "category_slug": "general",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
+    },
+    "7UeLUueVRqvHR1": {
+      "name": "Unisul TV",
+      "url": "https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=",
+      "kind": "stream",
+      "category": "Cultura",
+      "category_slug": "culture",
+      "isGeoBlocked": false,
+      "languages": [
+        "por"
+      ],
+      "inactive_count": 0,
+      "first_seen": "2026-12-22T14:40:41.226022+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     },
     "XvuJoSDFPUMMIb": {
       "name": "TVNBN",
@@ -2039,9 +2039,9 @@
       "languages": [
         "por"
       ],
-      "inactive_count": 1,
+      "inactive_count": 2,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
       "last_ok": "2026-12-23T22:40:02.883727+00:00"
     },
     "eTCuy4QKHtum76": {
@@ -2056,12 +2056,12 @@
       ],
       "inactive_count": 0,
       "first_seen": "2026-12-22T14:40:41.226022+00:00",
-      "last_seen": "2026-12-24T05:20:31.208123+00:00",
-      "last_ok": "2026-12-24T05:20:31.208123+00:00"
+      "last_seen": "2026-12-24T13:27:52.693511+00:00",
+      "last_ok": "2026-12-24T13:27:52.693511+00:00"
     }
   },
-  "last_update": "2026-12-24T05:20:31.208123+00:00",
-  "update_count": 8,
+  "last_update": "2026-12-24T13:27:52.693511+00:00",
+  "update_count": 9,
   "stats": {
     "catalog": 137,
     "active": 137,
