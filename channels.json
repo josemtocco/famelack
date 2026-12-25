@@ -1,39 +1,9 @@
 [
   {
-    "name": "Cartoon Network Latin America Brazil",
-    "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8",
-    "category": "Animação",
-    "nanoid": "n1fwFhAYUAT4DX"
-  },
-  {
-    "name": "Cartoonito Latin America Brazil",
-    "url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8",
-    "category": "Animação",
-    "nanoid": "mwHSTM69pCIzkj"
-  },
-  {
-    "name": "DreamWorks Channel Latin America Brazil",
-    "url": "https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8",
-    "category": "Animação",
-    "nanoid": "9XbbeVg1n5OqoY"
-  },
-  {
-    "name": "Tooncast Brazil",
-    "url": "https://cdn-1.netplaygo.com.br/TOONCAST/playlist.m3u8",
-    "category": "Animação",
-    "nanoid": "ULyYWUZcwIJmqd"
-  },
-  {
     "name": "AWTV",
     "url": "https://awtv.nuvemplay.live/hls/stream.m3u8",
     "category": "Clássicos",
     "nanoid": "aPpjoxS7Oyu4bM"
-  },
-  {
-    "name": "1001 Noites",
-    "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8",
-    "category": "Compras",
-    "nanoid": "rtbi6hxyaPNSIn"
   },
   {
     "name": "Comedy Central Brasil",
@@ -42,70 +12,10 @@
     "nanoid": "d6kHOoZLBLz2MF"
   },
   {
-    "name": "Food Network Latin America Brazil",
-    "url": "https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8",
-    "category": "Culinária",
-    "nanoid": "exMyzeywJG1fc3"
-  },
-  {
     "name": "Bem Mais TV",
     "url": "https://d1wphzgkgc.map.azionedge.net/bemmaistv01/bemmaistv01/playlist.m3u8",
-    "category": "Cultura",
+    "category": "Educação",
     "nanoid": "L3YkR6AcwrR8JI"
-  },
-  {
-    "name": "REDE SPi",
-    "url": "https://video11.logicahost.com.br/redespi/redespi/playlist.m3u8",
-    "category": "Cultura",
-    "nanoid": "zcoCA9mHfb19F8"
-  },
-  {
-    "name": "STZ TV",
-    "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8",
-    "category": "Cultura",
-    "nanoid": "7omf3emk4fDdL8"
-  },
-  {
-    "name": "TV Life America",
-    "url": "https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8",
-    "category": "Cultura",
-    "nanoid": "J4eb8pMfTeVAGZ"
-  },
-  {
-    "name": "TV UFOP",
-    "url": "https://app.tvufop.com.br/hls/tvufop.m3u8",
-    "category": "Cultura",
-    "nanoid": "HhUtzRJjCR6lUu"
-  },
-  {
-    "name": "TVE RS",
-    "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
-    "category": "Cultura",
-    "nanoid": "eTCuy4QKHtum76"
-  },
-  {
-    "name": "Unisul TV",
-    "url": "https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=",
-    "category": "Cultura",
-    "nanoid": "7UeLUueVRqvHR1"
-  },
-  {
-    "name": "History",
-    "url": "https://cdn-6.nxplay.com.br/HISTORY/index.m3u8",
-    "category": "Documentários",
-    "nanoid": "pwNSvcC8tmy7wH"
-  },
-  {
-    "name": "History 2 Latin America Brazil",
-    "url": "https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8",
-    "category": "Documentários",
-    "nanoid": "LibEmLeog5q1Cm"
-  },
-  {
-    "name": "NatureTime BR",
-    "url": "https://amg00090-blueantmedia-naturetime-samsungse-axgcn.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungse/playlist.m3u8",
-    "category": "Documentários",
-    "nanoid": "846V8NIrMo8bSl"
   },
   {
     "name": "Canal Educacao",
@@ -136,6 +46,24 @@
     "url": "https://video10.logicahost.com.br/unisanta/unisanta/playlist.m3u8",
     "category": "Educação",
     "nanoid": "sI8hLOEw48l5jP"
+  },
+  {
+    "name": "TV UFOP",
+    "url": "https://app.tvufop.com.br/hls/tvufop.m3u8",
+    "category": "Educação",
+    "nanoid": "HhUtzRJjCR6lUu"
+  },
+  {
+    "name": "TVE RS",
+    "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
+    "category": "Educação",
+    "nanoid": "eTCuy4QKHtum76"
+  },
+  {
+    "name": "Unisul TV",
+    "url": "https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=",
+    "category": "Educação",
+    "nanoid": "7UeLUueVRqvHR1"
   },
   {
     "name": "+MaisUm",
@@ -192,6 +120,12 @@
     "nanoid": "nAmOoT8sSkynoe"
   },
   {
+    "name": "REDE SPi",
+    "url": "https://video11.logicahost.com.br/redespi/redespi/playlist.m3u8",
+    "category": "Entretenimento",
+    "nanoid": "zcoCA9mHfb19F8"
+  },
+  {
     "name": "Rede NGT",
     "url": "https://isaocorp.cloudecast.com/ngt/index.m3u8",
     "category": "Entretenimento",
@@ -234,22 +168,10 @@
     "nanoid": "ttXq8ZNg7RXMjI"
   },
   {
-    "name": "CINDIE TV",
-    "url": "https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8",
-    "category": "Filmes",
-    "nanoid": "zPf2V7QxJLXO2P"
-  },
-  {
-    "name": "Classique TV",
-    "url": "https://stmv1.srvif.com/classique/classique/playlist.m3u8",
-    "category": "Filmes",
-    "nanoid": "UOMFXhyr1JXaa5"
-  },
-  {
-    "name": "MyTime Movie Network",
-    "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8",
-    "category": "Filmes",
-    "nanoid": "AWbO3MTrOLeQig"
+    "name": "1001 Noites",
+    "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8",
+    "category": "Geral",
+    "nanoid": "rtbi6hxyaPNSIn"
   },
   {
     "name": "Adesso TV",
@@ -274,6 +196,12 @@
     "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
     "category": "Geral",
     "nanoid": "Gv1yxD6u5vITHV"
+  },
+  {
+    "name": "CINDIE TV",
+    "url": "https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8",
+    "category": "Geral",
+    "nanoid": "zPf2V7QxJLXO2P"
   },
   {
     "name": "COM Brasil",
@@ -306,6 +234,12 @@
     "nanoid": "1mJKc8xpAhQyKt"
   },
   {
+    "name": "Classique TV",
+    "url": "https://stmv1.srvif.com/classique/classique/playlist.m3u8",
+    "category": "Geral",
+    "nanoid": "UOMFXhyr1JXaa5"
+  },
+  {
     "name": "ConecTV Brasil",
     "url": "https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8",
     "category": "Geral",
@@ -330,6 +264,18 @@
     "nanoid": "2nMTmYzlgyLzZn"
   },
   {
+    "name": "Despertar TV",
+    "url": "https://br.conectmy.com.br/DespertarTV/index.m3u8",
+    "category": "Geral",
+    "nanoid": "x5mwCmjYC8lT9Y"
+  },
+  {
+    "name": "DreamWorks Channel Latin America Brazil",
+    "url": "https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8",
+    "category": "Geral",
+    "nanoid": "9XbbeVg1n5OqoY"
+  },
+  {
     "name": "EUTV",
     "url": "https://srt01.logicahost.com.br/kc_eutv/index.m3u8",
     "category": "Geral",
@@ -342,10 +288,64 @@
     "nanoid": "b3HmytgXpnq9Lw"
   },
   {
+    "name": "Fonte TV",
+    "url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8",
+    "category": "Geral",
+    "nanoid": "GhFNKINnqmhJYK"
+  },
+  {
+    "name": "Food Network Latin America Brazil",
+    "url": "https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8",
+    "category": "Geral",
+    "nanoid": "exMyzeywJG1fc3"
+  },
+  {
+    "name": "Gospel Cartoon",
+    "url": "https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8",
+    "category": "Geral",
+    "nanoid": "a9d7JKx2qFGJdJ"
+  },
+  {
+    "name": "Gospel Movie TV",
+    "url": "https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8",
+    "category": "Geral",
+    "nanoid": "g6KFBBvO5NqNqG"
+  },
+  {
+    "name": "History",
+    "url": "https://cdn-6.nxplay.com.br/HISTORY/index.m3u8",
+    "category": "Geral",
+    "nanoid": "pwNSvcC8tmy7wH"
+  },
+  {
+    "name": "History 2 Latin America Brazil",
+    "url": "https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8",
+    "category": "Geral",
+    "nanoid": "LibEmLeog5q1Cm"
+  },
+  {
+    "name": "IMPD TV Worldwide",
+    "url": "https://igrejamundial.nuvemplay.live/hls/stream.m3u8",
+    "category": "Geral",
+    "nanoid": "5Qp2TZPAiKhcdU"
+  },
+  {
     "name": "L!ke",
     "url": "https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8",
     "category": "Geral",
     "nanoid": "jsKaliNIblEwB9"
+  },
+  {
+    "name": "MyTime Movie Network",
+    "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8",
+    "category": "Geral",
+    "nanoid": "AWbO3MTrOLeQig"
+  },
+  {
+    "name": "NatureTime BR",
+    "url": "https://amg00090-blueantmedia-naturetime-samsungse-axgcn.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungse/playlist.m3u8",
+    "category": "Geral",
+    "nanoid": "846V8NIrMo8bSl"
   },
   {
     "name": "O Dia TV",
@@ -358,6 +358,12 @@
     "url": "https://isaocorp.cloudecast.com/playtv/index.m3u8",
     "category": "Geral",
     "nanoid": "RyOVqbmtMSnxSw"
+  },
+  {
+    "name": "Plenitude TV",
+    "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8",
+    "category": "Geral",
+    "nanoid": "80LbGxmVbKe73Z"
   },
   {
     "name": "RBATV",
@@ -382,6 +388,18 @@
     "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
     "category": "Geral",
     "nanoid": "OKRKy0KkktDnXu"
+  },
+  {
+    "name": "Rede Gospel",
+    "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
+    "category": "Geral",
+    "nanoid": "G7hfnJjWbtmF49"
+  },
+  {
+    "name": "Rede Impacto Gospel TV",
+    "url": "https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8",
+    "category": "Geral",
+    "nanoid": "4U0vPt3xonAlyK"
   },
   {
     "name": "Rede Meio Norte",
@@ -442,6 +460,12 @@
     "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8",
     "category": "Geral",
     "nanoid": "YT6xhGpFtzQ7eS"
+  },
+  {
+    "name": "TV Aparecida",
+    "url": "https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8",
+    "category": "Geral",
+    "nanoid": "sDQABoW0Q83Dxf"
   },
   {
     "name": "TV Arapuan",
@@ -522,6 +546,18 @@
     "nanoid": "OXfFnCDtrQdqyq"
   },
   {
+    "name": "TV Life America",
+    "url": "https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8",
+    "category": "Geral",
+    "nanoid": "J4eb8pMfTeVAGZ"
+  },
+  {
+    "name": "TV Maanaim",
+    "url": "https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8",
+    "category": "Geral",
+    "nanoid": "uIVAe8DSGFaFTP"
+  },
+  {
     "name": "TV Mais Marica",
     "url": "https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8",
     "category": "Geral",
@@ -538,6 +574,18 @@
     "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8",
     "category": "Geral",
     "nanoid": "pi2MZbrMdUBAEF"
+  },
+  {
+    "name": "TV Padre Cicero",
+    "url": "https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8",
+    "category": "Geral",
+    "nanoid": "dcIkvJvyHx3mhL"
+  },
+  {
+    "name": "TV Pai Eterno",
+    "url": "https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8",
+    "category": "Geral",
+    "nanoid": "XpxA94QtQs0LY5"
   },
   {
     "name": "TV Passo Fundo",
@@ -562,6 +610,18 @@
     "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
     "category": "Geral",
     "nanoid": "3SFbEQ5XiHL1nO"
+  },
+  {
+    "name": "TV Terceiro Anjo",
+    "url": "https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8",
+    "category": "Geral",
+    "nanoid": "RR1JUgMyYIDOOG"
+  },
+  {
+    "name": "TV Universal",
+    "url": "https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8",
+    "category": "Geral",
+    "nanoid": "gCVJcKLK6bSl2b"
   },
   {
     "name": "TV Vila Real",
@@ -600,10 +660,28 @@
     "nanoid": "lagHJficp6nYbz"
   },
   {
+    "name": "Cartoon Network Latin America Brazil",
+    "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8",
+    "category": "Infantil",
+    "nanoid": "n1fwFhAYUAT4DX"
+  },
+  {
+    "name": "Cartoonito Latin America Brazil",
+    "url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8",
+    "category": "Infantil",
+    "nanoid": "mwHSTM69pCIzkj"
+  },
+  {
     "name": "Discovery Kids Latin America Brazil",
     "url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8",
     "category": "Infantil",
     "nanoid": "yBEPccaAuhWYRd"
+  },
+  {
+    "name": "NickOnline",
+    "url": "https://x1co.com.br/hls/stream.m3u8",
+    "category": "Infantil",
+    "nanoid": "1JYYpqQgnjcE3u"
   },
   {
     "name": "Nickelodeon",
@@ -616,6 +694,12 @@
     "url": "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8",
     "category": "Infantil",
     "nanoid": "Vb5UmL3kI10ppP"
+  },
+  {
+    "name": "Tooncast Brazil",
+    "url": "https://cdn-1.netplaygo.com.br/TOONCAST/playlist.m3u8",
+    "category": "Infantil",
+    "nanoid": "ULyYWUZcwIJmqd"
   },
   {
     "name": "Canal Gov",
@@ -696,6 +780,12 @@
     "nanoid": "Q3Qw7sPKfEigSW"
   },
   {
+    "name": "STZ TV",
+    "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8",
+    "category": "Notícias",
+    "nanoid": "7omf3emk4fDdL8"
+  },
+  {
     "name": "TCM 10 HD",
     "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
     "category": "Notícias",
@@ -724,90 +814,6 @@
     "url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8",
     "category": "Outdoor",
     "nanoid": "Uk3TstZNoN0RvI"
-  },
-  {
-    "name": "Despertar TV",
-    "url": "https://br.conectmy.com.br/DespertarTV/index.m3u8",
-    "category": "Religioso",
-    "nanoid": "x5mwCmjYC8lT9Y"
-  },
-  {
-    "name": "Fonte TV",
-    "url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8",
-    "category": "Religioso",
-    "nanoid": "GhFNKINnqmhJYK"
-  },
-  {
-    "name": "Gospel Cartoon",
-    "url": "https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8",
-    "category": "Religioso",
-    "nanoid": "a9d7JKx2qFGJdJ"
-  },
-  {
-    "name": "Gospel Movie TV",
-    "url": "https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8",
-    "category": "Religioso",
-    "nanoid": "g6KFBBvO5NqNqG"
-  },
-  {
-    "name": "IMPD TV Worldwide",
-    "url": "https://igrejamundial.nuvemplay.live/hls/stream.m3u8",
-    "category": "Religioso",
-    "nanoid": "5Qp2TZPAiKhcdU"
-  },
-  {
-    "name": "Plenitude TV",
-    "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8",
-    "category": "Religioso",
-    "nanoid": "80LbGxmVbKe73Z"
-  },
-  {
-    "name": "Rede Gospel",
-    "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
-    "category": "Religioso",
-    "nanoid": "G7hfnJjWbtmF49"
-  },
-  {
-    "name": "Rede Impacto Gospel TV",
-    "url": "https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8",
-    "category": "Religioso",
-    "nanoid": "4U0vPt3xonAlyK"
-  },
-  {
-    "name": "TV Aparecida",
-    "url": "https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8",
-    "category": "Religioso",
-    "nanoid": "sDQABoW0Q83Dxf"
-  },
-  {
-    "name": "TV Maanaim",
-    "url": "https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8",
-    "category": "Religioso",
-    "nanoid": "uIVAe8DSGFaFTP"
-  },
-  {
-    "name": "TV Padre Cicero",
-    "url": "https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8",
-    "category": "Religioso",
-    "nanoid": "dcIkvJvyHx3mhL"
-  },
-  {
-    "name": "TV Pai Eterno",
-    "url": "https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8",
-    "category": "Religioso",
-    "nanoid": "XpxA94QtQs0LY5"
-  },
-  {
-    "name": "TV Terceiro Anjo",
-    "url": "https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8",
-    "category": "Religioso",
-    "nanoid": "RR1JUgMyYIDOOG"
-  },
-  {
-    "name": "TV Universal",
-    "url": "https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8",
-    "category": "Religioso",
-    "nanoid": "gCVJcKLK6bSl2b"
   },
   {
     "name": "TV Series",
