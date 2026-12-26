@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Atualizado" group-title="Info",Atualizado 2026-12-26 12:38 UTC
+#EXTINF:-1 tvg-id="" tvg-name="Atualizado" group-title="Info",Atualizado 2026-12-26 21:30 UTC
 https://famelack.com
 #EXTINF:-1 tvg-id="n1fwFhAYUAT4DX" tvg-name="Cartoon Network Latin America Brazil" group-title="Animação",Cartoon Network Latin America Brazil
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
@@ -151,8 +151,6 @@ https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8
 #EXTINF:-1 tvg-id="YT6xhGpFtzQ7eS" tvg-name="TV Alternativa" group-title="Geral",TV Alternativa
 https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
-#EXTINF:-1 tvg-id="pP6SnedE0hiHpP" tvg-name="TV Arapuan" group-title="Geral",TV Arapuan
-https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 #EXTINF:-1 tvg-id="KVllxnWTBDMvKb" tvg-name="TV BRICS Portuguese" group-title="Geral",TV BRICS Portuguese
 https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 #EXTINF:-1 tvg-id="ZJOYM3VaO0rhgL" tvg-name="TV Brasil" group-title="Geral",TV Brasil
