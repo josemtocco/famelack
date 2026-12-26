@@ -1,12 +1,44 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Atualizado" group-title="Info",Atualizado 2026-12-25 22:35 UTC
+#EXTINF:-1 tvg-id="" tvg-name="Atualizado" group-title="Info",Atualizado 2026-12-26 05:00 UTC
 https://famelack.com
+#EXTINF:-1 tvg-id="n1fwFhAYUAT4DX" tvg-name="Cartoon Network Latin America Brazil" group-title="Animação",Cartoon Network Latin America Brazil
+https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
+#EXTINF:-1 tvg-id="mwHSTM69pCIzkj" tvg-name="Cartoonito Latin America Brazil" group-title="Animação",Cartoonito Latin America Brazil
+https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8
+#EXTINF:-1 tvg-id="9XbbeVg1n5OqoY" tvg-name="DreamWorks Channel Latin America Brazil" group-title="Animação",DreamWorks Channel Latin America Brazil
+https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8
+#EXTINF:-1 tvg-id="1JYYpqQgnjcE3u" tvg-name="NickOnline" group-title="Animação",NickOnline
+https://x1co.com.br/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ULyYWUZcwIJmqd" tvg-name="Tooncast Brazil" group-title="Animação",Tooncast Brazil
+https://cdn-1.netplaygo.com.br/TOONCAST/playlist.m3u8
 #EXTINF:-1 tvg-id="aPpjoxS7Oyu4bM" tvg-name="AWTV" group-title="Clássicos",AWTV
 https://awtv.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="rtbi6hxyaPNSIn" tvg-name="1001 Noites" group-title="Compras",1001 Noites
+https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
 #EXTINF:-1 tvg-id="d6kHOoZLBLz2MF" tvg-name="Comedy Central Brasil" group-title="Comédia",Comedy Central Brasil
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
-#EXTINF:-1 tvg-id="L3YkR6AcwrR8JI" tvg-name="Bem Mais TV" group-title="Educação",Bem Mais TV
+#EXTINF:-1 tvg-id="exMyzeywJG1fc3" tvg-name="Food Network Latin America Brazil" group-title="Culinária",Food Network Latin America Brazil
+https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8
+#EXTINF:-1 tvg-id="L3YkR6AcwrR8JI" tvg-name="Bem Mais TV" group-title="Cultura",Bem Mais TV
 https://d1wphzgkgc.map.azionedge.net/bemmaistv01/bemmaistv01/playlist.m3u8
+#EXTINF:-1 tvg-id="zcoCA9mHfb19F8" tvg-name="REDE SPi" group-title="Cultura",REDE SPi
+https://video11.logicahost.com.br/redespi/redespi/playlist.m3u8
+#EXTINF:-1 tvg-id="7omf3emk4fDdL8" tvg-name="STZ TV" group-title="Cultura",STZ TV
+https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
+#EXTINF:-1 tvg-id="J4eb8pMfTeVAGZ" tvg-name="TV Life America" group-title="Cultura",TV Life America
+https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
+#EXTINF:-1 tvg-id="HhUtzRJjCR6lUu" tvg-name="TV UFOP" group-title="Cultura",TV UFOP
+https://app.tvufop.com.br/hls/tvufop.m3u8
+#EXTINF:-1 tvg-id="eTCuy4QKHtum76" tvg-name="TVE RS" group-title="Cultura",TVE RS
+https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
+#EXTINF:-1 tvg-id="7UeLUueVRqvHR1" tvg-name="Unisul TV" group-title="Cultura",Unisul TV
+https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
+#EXTINF:-1 tvg-id="pwNSvcC8tmy7wH" tvg-name="History" group-title="Documentários",History
+https://cdn-6.nxplay.com.br/HISTORY/index.m3u8
+#EXTINF:-1 tvg-id="LibEmLeog5q1Cm" tvg-name="History 2 Latin America Brazil" group-title="Documentários",History 2 Latin America Brazil
+https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8
+#EXTINF:-1 tvg-id="846V8NIrMo8bSl" tvg-name="NatureTime BR" group-title="Documentários",NatureTime BR
+https://amg00090-blueantmedia-naturetime-samsungse-axgcn.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungse/playlist.m3u8
 #EXTINF:-1 tvg-id="7nyUSJn5aAWm7k" tvg-name="Canal Educacao" group-title="Educação",Canal Educacao
 https://canaleducacao-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="hrsVs9qqIiOboO" tvg-name="Canal FDR" group-title="Educação",Canal FDR
@@ -17,12 +49,6 @@ https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 #EXTINF:-1 tvg-id="sI8hLOEw48l5jP" tvg-name="Santa Cecilia TV" group-title="Educação",Santa Cecilia TV
 https://video10.logicahost.com.br/unisanta/unisanta/playlist.m3u8
-#EXTINF:-1 tvg-id="HhUtzRJjCR6lUu" tvg-name="TV UFOP" group-title="Educação",TV UFOP
-https://app.tvufop.com.br/hls/tvufop.m3u8
-#EXTINF:-1 tvg-id="eTCuy4QKHtum76" tvg-name="TVE RS" group-title="Educação",TVE RS
-https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
-#EXTINF:-1 tvg-id="7UeLUueVRqvHR1" tvg-name="Unisul TV" group-title="Educação",Unisul TV
-https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
 #EXTINF:-1 tvg-id="aKKZkEC54PsysO" tvg-name="+MaisUm" group-title="Entretenimento",+MaisUm
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="d978UybcYA16ux" tvg-name="Canal N" group-title="Entretenimento",Canal N
@@ -41,8 +67,6 @@ https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
 #EXTINF:-1 tvg-id="nAmOoT8sSkynoe" tvg-name="Petlovers TV" group-title="Entretenimento",Petlovers TV
 https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
-#EXTINF:-1 tvg-id="zcoCA9mHfb19F8" tvg-name="REDE SPi" group-title="Entretenimento",REDE SPi
-https://video11.logicahost.com.br/redespi/redespi/playlist.m3u8
 #EXTINF:-1 tvg-id="jGHLE7FGPpDgid" tvg-name="Rede NGT" group-title="Entretenimento",Rede NGT
 https://isaocorp.cloudecast.com/ngt/index.m3u8
 #EXTINF:-1 tvg-id="QpFBz4IliCTjej" tvg-name="Sony Channel" group-title="Entretenimento",Sony Channel
@@ -57,8 +81,12 @@ https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
 https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 #EXTINF:-1 tvg-id="ttXq8ZNg7RXMjI" tvg-name="UMA TV" group-title="Entretenimento",UMA TV
 https://umatv.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="rtbi6hxyaPNSIn" tvg-name="1001 Noites" group-title="Geral",1001 Noites
-https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
+#EXTINF:-1 tvg-id="zPf2V7QxJLXO2P" tvg-name="CINDIE TV" group-title="Filmes",CINDIE TV
+https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
+#EXTINF:-1 tvg-id="UOMFXhyr1JXaa5" tvg-name="Classique TV" group-title="Filmes",Classique TV
+https://stmv1.srvif.com/classique/classique/playlist.m3u8
+#EXTINF:-1 tvg-id="AWbO3MTrOLeQig" tvg-name="MyTime Movie Network" group-title="Filmes",MyTime Movie Network
+https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SM0FavCZG665bI" tvg-name="Adesso TV" group-title="Geral",Adesso TV
 https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 #EXTINF:-1 tvg-id="wjGP3n4DkSPVQ1" tvg-name="Amazon Sat" group-title="Geral",Amazon Sat
@@ -67,8 +95,6 @@ https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 #EXTINF:-1 tvg-id="Gv1yxD6u5vITHV" tvg-name="Boas Novas" group-title="Geral",Boas Novas
 https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
-#EXTINF:-1 tvg-id="zPf2V7QxJLXO2P" tvg-name="CINDIE TV" group-title="Geral",CINDIE TV
-https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 #EXTINF:-1 tvg-id="DNa7AQHZDPi0it" tvg-name="COM Brasil" group-title="Geral",COM Brasil
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
 #EXTINF:-1 tvg-id="yeGOxGUEcp1bap" tvg-name="Canal 25 Jundiai" group-title="Geral",Canal 25 Jundiai
@@ -79,8 +105,6 @@ https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8
 https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="1mJKc8xpAhQyKt" tvg-name="Catve2" group-title="Geral",Catve2
 https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8
-#EXTINF:-1 tvg-id="UOMFXhyr1JXaa5" tvg-name="Classique TV" group-title="Geral",Classique TV
-https://stmv1.srvif.com/classique/classique/playlist.m3u8
 #EXTINF:-1 tvg-id="UgU49sPYs4BxYb" tvg-name="ConecTV Brasil" group-title="Geral",ConecTV Brasil
 https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
 #EXTINF:-1 tvg-id="UAhjaEtOqhMqWa" tvg-name="Conexao TV" group-title="Geral",Conexao TV
@@ -89,40 +113,16 @@ https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8
 https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
 #EXTINF:-1 tvg-id="2nMTmYzlgyLzZn" tvg-name="Demais TV" group-title="Geral",Demais TV
 https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
-#EXTINF:-1 tvg-id="x5mwCmjYC8lT9Y" tvg-name="Despertar TV" group-title="Geral",Despertar TV
-https://br.conectmy.com.br/DespertarTV/index.m3u8
-#EXTINF:-1 tvg-id="9XbbeVg1n5OqoY" tvg-name="DreamWorks Channel Latin America Brazil" group-title="Geral",DreamWorks Channel Latin America Brazil
-https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8
 #EXTINF:-1 tvg-id="vTgAI9VGNp0y8I" tvg-name="EUTV" group-title="Geral",EUTV
 https://srt01.logicahost.com.br/kc_eutv/index.m3u8
 #EXTINF:-1 tvg-id="b3HmytgXpnq9Lw" tvg-name="Fala Litoral" group-title="Geral",Fala Litoral
 https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
-#EXTINF:-1 tvg-id="GhFNKINnqmhJYK" tvg-name="Fonte TV" group-title="Geral",Fonte TV
-https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
-#EXTINF:-1 tvg-id="exMyzeywJG1fc3" tvg-name="Food Network Latin America Brazil" group-title="Geral",Food Network Latin America Brazil
-https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="a9d7JKx2qFGJdJ" tvg-name="Gospel Cartoon" group-title="Geral",Gospel Cartoon
-https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
-#EXTINF:-1 tvg-id="g6KFBBvO5NqNqG" tvg-name="Gospel Movie TV" group-title="Geral",Gospel Movie TV
-https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
-#EXTINF:-1 tvg-id="pwNSvcC8tmy7wH" tvg-name="History" group-title="Geral",History
-https://cdn-6.nxplay.com.br/HISTORY/index.m3u8
-#EXTINF:-1 tvg-id="LibEmLeog5q1Cm" tvg-name="History 2 Latin America Brazil" group-title="Geral",History 2 Latin America Brazil
-https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8
-#EXTINF:-1 tvg-id="5Qp2TZPAiKhcdU" tvg-name="IMPD TV Worldwide" group-title="Geral",IMPD TV Worldwide
-https://igrejamundial.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="jsKaliNIblEwB9" tvg-name="L!ke" group-title="Geral",L!ke
 https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
-#EXTINF:-1 tvg-id="AWbO3MTrOLeQig" tvg-name="MyTime Movie Network" group-title="Geral",MyTime Movie Network
-https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="846V8NIrMo8bSl" tvg-name="NatureTime BR" group-title="Geral",NatureTime BR
-https://amg00090-blueantmedia-naturetime-samsungse-axgcn.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungse/playlist.m3u8
 #EXTINF:-1 tvg-id="TTOE5JAF2dsOwo" tvg-name="O Dia TV" group-title="Geral",O Dia TV
 https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
 #EXTINF:-1 tvg-id="RyOVqbmtMSnxSw" tvg-name="Play TV" group-title="Geral",Play TV
 https://isaocorp.cloudecast.com/playtv/index.m3u8
-#EXTINF:-1 tvg-id="80LbGxmVbKe73Z" tvg-name="Plenitude TV" group-title="Geral",Plenitude TV
-https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
 #EXTINF:-1 tvg-id="jKDEdNqLxjs3LB" tvg-name="RBATV" group-title="Geral",RBATV
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 #EXTINF:-1 tvg-id="rt7SLz6glAqm6R" tvg-name="Record" group-title="Geral",Record
@@ -131,10 +131,6 @@ https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 #EXTINF:-1 tvg-id="OKRKy0KkktDnXu" tvg-name="Rede Brasil" group-title="Geral",Rede Brasil
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="G7hfnJjWbtmF49" tvg-name="Rede Gospel" group-title="Geral",Rede Gospel
-https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
-#EXTINF:-1 tvg-id="4U0vPt3xonAlyK" tvg-name="Rede Impacto Gospel TV" group-title="Geral",Rede Impacto Gospel TV
-https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8
 #EXTINF:-1 tvg-id="iXVYKPck3jQlO0" tvg-name="Rede Meio Norte" group-title="Geral",Rede Meio Norte
 https://maystreaming.cloudecast.com/redemeio/index.m3u8
 #EXTINF:-1 tvg-id="trGjHBEHG2rfsL" tvg-name="Rede SPTV" group-title="Geral",Rede SPTV
@@ -155,8 +151,6 @@ https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8
 #EXTINF:-1 tvg-id="YT6xhGpFtzQ7eS" tvg-name="TV Alternativa" group-title="Geral",TV Alternativa
 https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
-#EXTINF:-1 tvg-id="sDQABoW0Q83Dxf" tvg-name="TV Aparecida" group-title="Geral",TV Aparecida
-https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
 #EXTINF:-1 tvg-id="pP6SnedE0hiHpP" tvg-name="TV Arapuan" group-title="Geral",TV Arapuan
 https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 #EXTINF:-1 tvg-id="KVllxnWTBDMvKb" tvg-name="TV BRICS Portuguese" group-title="Geral",TV BRICS Portuguese
@@ -183,20 +177,12 @@ https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8
 https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8
 #EXTINF:-1 tvg-id="OXfFnCDtrQdqyq" tvg-name="TV Guara" group-title="Geral",TV Guara
 https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
-#EXTINF:-1 tvg-id="J4eb8pMfTeVAGZ" tvg-name="TV Life America" group-title="Geral",TV Life America
-https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
-#EXTINF:-1 tvg-id="uIVAe8DSGFaFTP" tvg-name="TV Maanaim" group-title="Geral",TV Maanaim
-https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
 #EXTINF:-1 tvg-id="xa4uQgENeLOjdU" tvg-name="TV Mais Marica" group-title="Geral",TV Mais Marica
 https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
 #EXTINF:-1 tvg-id="J4DnDUqRUIuryu" tvg-name="TV Marajoara" group-title="Geral",TV Marajoara
 https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
 #EXTINF:-1 tvg-id="pi2MZbrMdUBAEF" tvg-name="TV Metropole" group-title="Geral",TV Metropole
 https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
-#EXTINF:-1 tvg-id="dcIkvJvyHx3mhL" tvg-name="TV Padre Cicero" group-title="Geral",TV Padre Cicero
-https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
-#EXTINF:-1 tvg-id="XpxA94QtQs0LY5" tvg-name="TV Pai Eterno" group-title="Geral",TV Pai Eterno
-https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8
 #EXTINF:-1 tvg-id="9IRp7pJ3B28WfW" tvg-name="TV Passo Fundo" group-title="Geral",TV Passo Fundo
 https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="w2GfVNVMjp9Up3" tvg-name="TV Petropolis" group-title="Geral",TV Petropolis
@@ -205,10 +191,6 @@ https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
 https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
 #EXTINF:-1 tvg-id="3SFbEQ5XiHL1nO" tvg-name="TV Sul Bahia" group-title="Geral",TV Sul Bahia
 https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="RR1JUgMyYIDOOG" tvg-name="TV Terceiro Anjo" group-title="Geral",TV Terceiro Anjo
-https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8
-#EXTINF:-1 tvg-id="gCVJcKLK6bSl2b" tvg-name="TV Universal" group-title="Geral",TV Universal
-https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Usf2BltRW6eJ5I" tvg-name="TV Vila Real" group-title="Geral",TV Vila Real
 https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
 #EXTINF:-1 tvg-id="UnzV9n8PzA8nFp" tvg-name="TVCOM Maceio" group-title="Geral",TVCOM Maceio
@@ -221,20 +203,12 @@ https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
 https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8
 #EXTINF:-1 tvg-id="lagHJficp6nYbz" tvg-name="ge Fast" group-title="Geral",ge Fast
 https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="n1fwFhAYUAT4DX" tvg-name="Cartoon Network Latin America Brazil" group-title="Infantil",Cartoon Network Latin America Brazil
-https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
-#EXTINF:-1 tvg-id="mwHSTM69pCIzkj" tvg-name="Cartoonito Latin America Brazil" group-title="Infantil",Cartoonito Latin America Brazil
-https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8
 #EXTINF:-1 tvg-id="yBEPccaAuhWYRd" tvg-name="Discovery Kids Latin America Brazil" group-title="Infantil",Discovery Kids Latin America Brazil
 https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8
-#EXTINF:-1 tvg-id="1JYYpqQgnjcE3u" tvg-name="NickOnline" group-title="Infantil",NickOnline
-https://x1co.com.br/hls/stream.m3u8
 #EXTINF:-1 tvg-id="iTYbfotwsIv7iD" tvg-name="Nickelodeon" group-title="Infantil",Nickelodeon
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-id="Vb5UmL3kI10ppP" tvg-name="Tooncast Brasil" group-title="Infantil",Tooncast Brasil
 https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
-#EXTINF:-1 tvg-id="ULyYWUZcwIJmqd" tvg-name="Tooncast Brazil" group-title="Infantil",Tooncast Brazil
-https://cdn-1.netplaygo.com.br/TOONCAST/playlist.m3u8
 #EXTINF:-1 tvg-id="nvi12xPQhPg1F5" tvg-name="Canal Gov" group-title="Legislativo",Canal Gov
 https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="zl4dG47LdOz5oN" tvg-name="TV Camara" group-title="Legislativo",TV Camara
@@ -261,8 +235,6 @@ https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
 #EXTINF:-1 tvg-id="Q3Qw7sPKfEigSW" tvg-name="SBT News" group-title="Notícias",SBT News
 https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
-#EXTINF:-1 tvg-id="7omf3emk4fDdL8" tvg-name="STZ TV" group-title="Notícias",STZ TV
-https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="tlMRtrczD2xa0E" tvg-name="TCM 10 HD" group-title="Notícias",TCM 10 HD
 https://live.tcm10.com.br/tcm10hd/stream.m3u8
 #EXTINF:-1 tvg-id="riJfvbebPYWsNV" tvg-name="TV Brusque" group-title="Notícias",TV Brusque
@@ -273,5 +245,33 @@ https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
 https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja.m3u8
 #EXTINF:-1 tvg-id="Uk3TstZNoN0RvI" tvg-name="Red Bull TV BR" group-title="Outdoor",Red Bull TV BR
 https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="x5mwCmjYC8lT9Y" tvg-name="Despertar TV" group-title="Religioso",Despertar TV
+https://br.conectmy.com.br/DespertarTV/index.m3u8
+#EXTINF:-1 tvg-id="GhFNKINnqmhJYK" tvg-name="Fonte TV" group-title="Religioso",Fonte TV
+https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
+#EXTINF:-1 tvg-id="a9d7JKx2qFGJdJ" tvg-name="Gospel Cartoon" group-title="Religioso",Gospel Cartoon
+https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
+#EXTINF:-1 tvg-id="g6KFBBvO5NqNqG" tvg-name="Gospel Movie TV" group-title="Religioso",Gospel Movie TV
+https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
+#EXTINF:-1 tvg-id="5Qp2TZPAiKhcdU" tvg-name="IMPD TV Worldwide" group-title="Religioso",IMPD TV Worldwide
+https://igrejamundial.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="80LbGxmVbKe73Z" tvg-name="Plenitude TV" group-title="Religioso",Plenitude TV
+https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
+#EXTINF:-1 tvg-id="G7hfnJjWbtmF49" tvg-name="Rede Gospel" group-title="Religioso",Rede Gospel
+https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
+#EXTINF:-1 tvg-id="4U0vPt3xonAlyK" tvg-name="Rede Impacto Gospel TV" group-title="Religioso",Rede Impacto Gospel TV
+https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8
+#EXTINF:-1 tvg-id="sDQABoW0Q83Dxf" tvg-name="TV Aparecida" group-title="Religioso",TV Aparecida
+https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
+#EXTINF:-1 tvg-id="uIVAe8DSGFaFTP" tvg-name="TV Maanaim" group-title="Religioso",TV Maanaim
+https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
+#EXTINF:-1 tvg-id="dcIkvJvyHx3mhL" tvg-name="TV Padre Cicero" group-title="Religioso",TV Padre Cicero
+https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
+#EXTINF:-1 tvg-id="XpxA94QtQs0LY5" tvg-name="TV Pai Eterno" group-title="Religioso",TV Pai Eterno
+https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8
+#EXTINF:-1 tvg-id="RR1JUgMyYIDOOG" tvg-name="TV Terceiro Anjo" group-title="Religioso",TV Terceiro Anjo
+https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8
+#EXTINF:-1 tvg-id="gCVJcKLK6bSl2b" tvg-name="TV Universal" group-title="Religioso",TV Universal
+https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="mYmsNZmHBieLeB" tvg-name="TV Series" group-title="Séries",TV Series
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
