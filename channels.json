@@ -288,12 +288,6 @@
     "nanoid": "DNa7AQHZDPi0it"
   },
   {
-    "name": "Canal 25 Jundiai",
-    "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
-    "category": "Geral",
-    "nanoid": "yeGOxGUEcp1bap"
-  },
-  {
     "name": "Catve FM",
     "url": "https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8",
     "category": "Geral",
@@ -448,6 +442,12 @@
     "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8",
     "category": "Geral",
     "nanoid": "YT6xhGpFtzQ7eS"
+  },
+  {
+    "name": "TV Arapuan",
+    "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
+    "category": "Geral",
+    "nanoid": "pP6SnedE0hiHpP"
   },
   {
     "name": "TV BRICS Portuguese",
