@@ -18,12 +18,6 @@
     "nanoid": "9XbbeVg1n5OqoY"
   },
   {
-    "name": "NickOnline",
-    "url": "https://x1co.com.br/hls/stream.m3u8",
-    "category": "Animação",
-    "nanoid": "1JYYpqQgnjcE3u"
-  },
-  {
     "name": "Tooncast Brazil",
     "url": "https://cdn-1.netplaygo.com.br/TOONCAST/playlist.m3u8",
     "category": "Animação",
@@ -286,6 +280,12 @@
     "url": "https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8",
     "category": "Geral",
     "nanoid": "DNa7AQHZDPi0it"
+  },
+  {
+    "name": "Canal 25 Jundiai",
+    "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
+    "category": "Geral",
+    "nanoid": "yeGOxGUEcp1bap"
   },
   {
     "name": "Catve FM",
