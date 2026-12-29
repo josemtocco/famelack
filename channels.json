@@ -18,12 +18,6 @@
     "nanoid": "9XbbeVg1n5OqoY"
   },
   {
-    "name": "NickOnline",
-    "url": "https://x1co.com.br/hls/stream.m3u8",
-    "category": "Animação",
-    "nanoid": "1JYYpqQgnjcE3u"
-  },
-  {
     "name": "Tooncast Brazil",
     "url": "https://cdn-1.netplaygo.com.br/TOONCAST/playlist.m3u8",
     "category": "Animação",
@@ -370,6 +364,12 @@
     "url": "https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8",
     "category": "Geral",
     "nanoid": "jKDEdNqLxjs3LB"
+  },
+  {
+    "name": "REDE SBC",
+    "url": "https://video01.brascast.com/rede1250/rede1250/playlist.m3u8",
+    "category": "Geral",
+    "nanoid": "8RwRD5hQVlFKmk"
   },
   {
     "name": "Record",

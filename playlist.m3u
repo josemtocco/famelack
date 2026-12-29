@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Atualizado" group-title="Info",Atualizado 2026-12-29 14:42 UTC
+#EXTINF:-1 tvg-id="" tvg-name="Atualizado" group-title="Info",Atualizado 2026-12-29 23:14 UTC
 https://famelack.com
 #EXTINF:-1 tvg-id="n1fwFhAYUAT4DX" tvg-name="Cartoon Network Latin America Brazil" group-title="Animação",Cartoon Network Latin America Brazil
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
@@ -7,8 +7,6 @@ https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
 https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8
 #EXTINF:-1 tvg-id="9XbbeVg1n5OqoY" tvg-name="DreamWorks Channel Latin America Brazil" group-title="Animação",DreamWorks Channel Latin America Brazil
 https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8
-#EXTINF:-1 tvg-id="1JYYpqQgnjcE3u" tvg-name="NickOnline" group-title="Animação",NickOnline
-https://x1co.com.br/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ULyYWUZcwIJmqd" tvg-name="Tooncast Brazil" group-title="Animação",Tooncast Brazil
 https://cdn-1.netplaygo.com.br/TOONCAST/playlist.m3u8
 #EXTINF:-1 tvg-id="aPpjoxS7Oyu4bM" tvg-name="AWTV" group-title="Clássicos",AWTV
@@ -125,6 +123,8 @@ https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
 https://isaocorp.cloudecast.com/playtv/index.m3u8
 #EXTINF:-1 tvg-id="jKDEdNqLxjs3LB" tvg-name="RBATV" group-title="Geral",RBATV
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
+#EXTINF:-1 tvg-id="8RwRD5hQVlFKmk" tvg-name="REDE SBC" group-title="Geral",REDE SBC
+https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 #EXTINF:-1 tvg-id="rt7SLz6glAqm6R" tvg-name="Record" group-title="Geral",Record
 https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 #EXTINF:-1 tvg-id="OBDd57YpdSCacm" tvg-name="RecordTV Sao Paulo" group-title="Geral",RecordTV Sao Paulo
