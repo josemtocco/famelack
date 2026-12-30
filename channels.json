@@ -354,6 +354,12 @@
     "nanoid": "jsKaliNIblEwB9"
   },
   {
+    "name": "NERY TV",
+    "url": "https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8",
+    "category": "Geral",
+    "nanoid": "U9QwRfkwNA8YSW"
+  },
+  {
     "name": "O Dia TV",
     "url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8",
     "category": "Geral",
@@ -430,6 +436,12 @@
     "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8",
     "category": "Geral",
     "nanoid": "LLNkgpUxL9eFFQ"
+  },
+  {
+    "name": "TCM Latin America Brazil",
+    "url": "https://cdn-1.netplaygo.com.br/TCM/playlist.m3u8",
+    "category": "Geral",
+    "nanoid": "d1QGtPNGNwv4qs"
   },
   {
     "name": "TV A Critica",
