@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Atualizado" group-title="Info",Atualizado 2026-12-31 05:30 UTC
+#EXTINF:-1 tvg-id="" tvg-name="Atualizado" group-title="Info",Atualizado 2026-12-31 14:01 UTC
 https://famelack.com
 #EXTINF:-1 tvg-id="n1fwFhAYUAT4DX" tvg-name="Cartoon Network Latin America Brazil" group-title="Animação",Cartoon Network Latin America Brazil
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
@@ -51,8 +51,6 @@ https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 https://video10.logicahost.com.br/unisanta/unisanta/playlist.m3u8
 #EXTINF:-1 tvg-id="aKKZkEC54PsysO" tvg-name="+MaisUm" group-title="Entretenimento",+MaisUm
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="d978UybcYA16ux" tvg-name="Canal N" group-title="Entretenimento",Canal N
-https://stmv.webtvninjas.com.br/canaln5188/canaln5188/playlist.m3u8
 #EXTINF:-1 tvg-id="4OYwTQMokvaR3R" tvg-name="Chroma TV" group-title="Entretenimento",Chroma TV
 https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
 #EXTINF:-1 tvg-id="bXLcz6uiJ323gF" tvg-name="Conecta Mais TV" group-title="Entretenimento",Conecta Mais TV
