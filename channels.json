@@ -294,12 +294,6 @@
     "nanoid": "DNa7AQHZDPi0it"
   },
   {
-    "name": "Canal 25 Jundiai",
-    "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
-    "category": "Geral",
-    "nanoid": "yeGOxGUEcp1bap"
-  },
-  {
     "name": "Catve FM",
     "url": "https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8",
     "category": "Geral",

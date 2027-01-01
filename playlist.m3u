@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Atualizado" group-title="Info",Atualizado 2027-01-01 05:51 UTC
+#EXTINF:-1 tvg-id="" tvg-name="Atualizado" group-title="Info",Atualizado 2027-01-01 14:41 UTC
 https://famelack.com
 #EXTINF:-1 tvg-id="n1fwFhAYUAT4DX" tvg-name="Cartoon Network Latin America Brazil" group-title="Animação",Cartoon Network Latin America Brazil
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
@@ -99,8 +99,6 @@ https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-id="DNa7AQHZDPi0it" tvg-name="COM Brasil" group-title="Geral",COM Brasil
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
-#EXTINF:-1 tvg-id="yeGOxGUEcp1bap" tvg-name="Canal 25 Jundiai" group-title="Geral",Canal 25 Jundiai
-https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
 #EXTINF:-1 tvg-id="v4GtUMLPMHYP7Y" tvg-name="Catve FM" group-title="Geral",Catve FM
 https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="8kzr4O6mpKtXrA" tvg-name="Catve Master TV" group-title="Geral",Catve Master TV
