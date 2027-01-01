@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Atualizado" group-title="Info",Atualizado 2026-12-31 23:15 UTC
+#EXTINF:-1 tvg-id="" tvg-name="Atualizado" group-title="Info",Atualizado 2027-01-01 05:51 UTC
 https://famelack.com
 #EXTINF:-1 tvg-id="n1fwFhAYUAT4DX" tvg-name="Cartoon Network Latin America Brazil" group-title="Animação",Cartoon Network Latin America Brazil
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
@@ -7,8 +7,14 @@ https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
 https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8
 #EXTINF:-1 tvg-id="9XbbeVg1n5OqoY" tvg-name="DreamWorks Channel Latin America Brazil" group-title="Animação",DreamWorks Channel Latin America Brazil
 https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8
+#EXTINF:-1 tvg-id="1JYYpqQgnjcE3u" tvg-name="NickOnline" group-title="Animação",NickOnline
+https://x1co.com.br/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ULyYWUZcwIJmqd" tvg-name="Tooncast Brazil" group-title="Animação",Tooncast Brazil
 https://cdn-1.netplaygo.com.br/TOONCAST/playlist.m3u8
+#EXTINF:-1 tvg-id="OJm4gLQet2dZtx" tvg-name="Discovery Turbo Latin America Brazil" group-title="Automóveis",Discovery Turbo Latin America Brazil
+https://cdn-6.nxplay.com.br/DISCOVERY_TURBO/index.m3u8
+#EXTINF:-1 tvg-id="3evsLUrT07yXod" tvg-name="Discovery Science Latin America Brazil" group-title="Ciência",Discovery Science Latin America Brazil
+https://cdn-6.nxplay.com.br/DISCOVERY_SCIENCE/index.m3u8
 #EXTINF:-1 tvg-id="aPpjoxS7Oyu4bM" tvg-name="AWTV" group-title="Clássicos",AWTV
 https://awtv.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="rtbi6hxyaPNSIn" tvg-name="1001 Noites" group-title="Compras",1001 Noites
@@ -179,6 +185,8 @@ https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8
 https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8
 #EXTINF:-1 tvg-id="OXfFnCDtrQdqyq" tvg-name="TV Guara" group-title="Geral",TV Guara
 https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
+#EXTINF:-1 tvg-id="kKdpiUaDF9L3Eb" tvg-name="TV Guarapari" group-title="Geral",TV Guarapari
+https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8
 #EXTINF:-1 tvg-id="xa4uQgENeLOjdU" tvg-name="TV Mais Marica" group-title="Geral",TV Mais Marica
 https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
 #EXTINF:-1 tvg-id="J4DnDUqRUIuryu" tvg-name="TV Marajoara" group-title="Geral",TV Marajoara

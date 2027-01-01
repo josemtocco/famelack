@@ -18,10 +18,28 @@
     "nanoid": "9XbbeVg1n5OqoY"
   },
   {
+    "name": "NickOnline",
+    "url": "https://x1co.com.br/hls/stream.m3u8",
+    "category": "Animação",
+    "nanoid": "1JYYpqQgnjcE3u"
+  },
+  {
     "name": "Tooncast Brazil",
     "url": "https://cdn-1.netplaygo.com.br/TOONCAST/playlist.m3u8",
     "category": "Animação",
     "nanoid": "ULyYWUZcwIJmqd"
+  },
+  {
+    "name": "Discovery Turbo Latin America Brazil",
+    "url": "https://cdn-6.nxplay.com.br/DISCOVERY_TURBO/index.m3u8",
+    "category": "Automóveis",
+    "nanoid": "OJm4gLQet2dZtx"
+  },
+  {
+    "name": "Discovery Science Latin America Brazil",
+    "url": "https://cdn-6.nxplay.com.br/DISCOVERY_SCIENCE/index.m3u8",
+    "category": "Ciência",
+    "nanoid": "3evsLUrT07yXod"
   },
   {
     "name": "AWTV",
@@ -532,6 +550,12 @@
     "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8",
     "category": "Geral",
     "nanoid": "OXfFnCDtrQdqyq"
+  },
+  {
+    "name": "TV Guarapari",
+    "url": "https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8",
+    "category": "Geral",
+    "nanoid": "kKdpiUaDF9L3Eb"
   },
   {
     "name": "TV Mais Marica",
